@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 5eac4f3e9cbf58242bd908a4fac0ab29
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - deathExplosion: {fileID: 8351193901913710161, guid: 95bfb650e4ed6874abde811a9b66a87d, type: 3}
+  - deathKnell: {fileID: 8300000, guid: 20f0fc7943fae7942a8569a7f4d79900, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
